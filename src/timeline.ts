@@ -1,5 +1,6 @@
 import { type ExtensionAPI, type SessionEntry } from "@earendil-works/pi-coding-agent";
-import { Type, type Static, type TextContent, type ImageContent, type ToolCall } from "@earendil-works/pi-ai";
+import { type TextContent, type ImageContent, type ToolCall } from "@earendil-works/pi-ai";
+import { Type, type Static } from "typebox";
 import { CompactionSummaryType, describeHistoryInterval, estimateHistoryTokens, formatTokens, formatContextUsage, isContextTool as isInternal, parseCheckpointPhase, RetainedCodemodeOutputType } from "./utils.js";
 import { getCompactionContextUsage, getCompactionProjection, isFoldedEntry, type CompactionDetails } from "./compaction-context.js";
 
